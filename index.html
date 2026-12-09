@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zara Jenner · Pick your poison</title>
-<meta name="description" content="London-born blonde, Miami-based. Princess or Goddess? Pick your poison.">
+<meta name="description" content="British blonde. Princess or Goddess? Pick your poison.">
 <meta name="robots" content="index, follow">
 <meta property="og:title" content="Zara Jenner">
-<meta property="og:description" content="London-born blonde, Miami-based. Pick your poison: Princess or Goddess…">
+<meta property="og:description" content="British blonde. Pick your poison: Princess or Goddess…">
 <meta property="og:image" content="banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
@@ -16,19 +16,19 @@
 @font-face{font-family:'Mr Dafoe';src:url(MrDafoe.ttf) format('truetype');font-display:swap}
 @font-face{font-family:'Inter';src:url(Inter.ttf) format('truetype');font-weight:100 900;font-display:swap}
 :root{
-  --ink:#0E0820; --ink2:#1a0f30; --pink:#FF2D6E; --pinkT:#FFEAF4;
-  --cyan:#00E6E1; --cyanT:#E6FFFE; --amber:#FF9B33; --amberT:#FFE7CC; --mute:#cfc6dc;
+  --ink:#0a0608; --ink2:#1a0a10; --pink:#FF2D6E; --pinkT:#FFEAF4;
+  --cyan:#ffffff; --cyanT:#ffffff; --amber:#FF2D6E; --amberT:#FFEAF4; --mute:#d6cdd1;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--ink);color:var(--pinkT);font-family:Inter,system-ui,sans-serif;font-weight:300;line-height:1.6;
-  background-image:radial-gradient(ellipse at 20% 0%,rgba(255,45,110,.18),transparent 55%),radial-gradient(ellipse at 90% 40%,rgba(0,230,225,.12),transparent 50%),radial-gradient(ellipse at 30% 100%,rgba(255,155,51,.10),transparent 50%);
+  background-image:radial-gradient(ellipse at 20% 0%,rgba(255,45,110,.18),transparent 55%),radial-gradient(ellipse at 90% 40%,rgba(255,255,255,.12),transparent 50%),radial-gradient(ellipse at 30% 100%,rgba(255,45,110,.10),transparent 50%);
   background-attachment:fixed;min-height:100vh}
 a{color:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px}
 .script{font-family:'Mr Dafoe',cursive;font-weight:400;line-height:1}
 .glow-pink{color:var(--pinkT);text-shadow:0 0 4px var(--pink),0 0 14px var(--pink),0 0 34px var(--pink),0 0 60px rgba(255,45,110,.6)}
-.glow-cyan{color:var(--cyanT);text-shadow:0 0 4px var(--cyan),0 0 14px var(--cyan),0 0 34px var(--cyan),0 0 60px rgba(0,230,225,.5)}
+.glow-cyan{color:var(--cyanT);text-shadow:0 0 4px var(--cyan),0 0 14px var(--cyan),0 0 34px var(--cyan),0 0 60px rgba(255,255,255,.5)}
 .glow-amber{color:var(--amberT);text-shadow:0 0 4px var(--amber),0 0 14px var(--amber),0 0 30px var(--amber)}
 @keyframes flicker{0%,18%,22%,25%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.55}}
 .flicker{animation:flicker 6s infinite}
@@ -56,8 +56,8 @@ h2.poison{text-align:center;font-size:clamp(46px,9vw,72px);margin:56px 0 6px}
 .card:hover{transform:translateY(-4px)}
 .card.princess{border:1.5px solid var(--pink);box-shadow:0 0 14px rgba(255,45,110,.45),inset 0 0 22px rgba(255,45,110,.12)}
 .card.princess:hover{box-shadow:0 0 26px rgba(255,45,110,.75),inset 0 0 30px rgba(255,45,110,.2)}
-.card.goddess{border:1.5px solid var(--cyan);box-shadow:0 0 14px rgba(0,230,225,.4),inset 0 0 22px rgba(0,230,225,.1)}
-.card.goddess:hover{box-shadow:0 0 26px rgba(0,230,225,.7),inset 0 0 30px rgba(0,230,225,.18)}
+.card.goddess{border:1.5px solid var(--cyan);box-shadow:0 0 14px rgba(255,255,255,.4),inset 0 0 22px rgba(255,255,255,.1)}
+.card.goddess:hover{box-shadow:0 0 26px rgba(255,255,255,.7),inset 0 0 30px rgba(255,255,255,.18)}
 .card h3{font-size:56px;margin-bottom:10px}
 .card p{font-size:15px;color:var(--pinkT)}
 .card .tag{display:inline-block;margin-top:16px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
@@ -67,15 +67,15 @@ h2.poison{text-align:center;font-size:clamp(46px,9vw,72px);margin:56px 0 6px}
 .links{margin:56px 0 0;display:grid;gap:12px}
 .links a{display:flex;align-items:center;justify-content:space-between;text-decoration:none;padding:16px 20px;border-radius:14px;
   border:1px solid rgba(255,234,244,.18);background:rgba(255,255,255,.03);font-weight:600;letter-spacing:.02em;transition:border-color .2s,box-shadow .2s}
-.links a:hover{border-color:var(--amber);box-shadow:0 0 16px rgba(255,155,51,.35)}
+.links a:hover{border-color:var(--amber);box-shadow:0 0 16px rgba(255,45,110,.35)}
 .links a span{font-weight:300;color:var(--mute);font-size:14px}
 .links a.main{border-color:var(--pink);box-shadow:0 0 14px rgba(255,45,110,.35)}
 
-.gifts{margin:56px 0 0;padding:26px 24px;border-radius:18px;border:1px dashed rgba(255,155,51,.5)}
+.gifts{margin:56px 0 0;padding:26px 24px;border-radius:18px;border:1px dashed rgba(255,45,110,.5)}
 .gifts h2{font-size:48px;margin-bottom:8px}
 .gifts p{font-size:15px}
 .gifts ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
-.gifts li{font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,155,51,.45);color:var(--amberT)}
+.gifts li{font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,45,110,.45);color:var(--amberT)}
 
 .quip{text-align:center;margin:60px 0 0;font-size:clamp(34px,7vw,48px)}
 footer{margin:60px 0 40px;text-align:center;color:var(--mute);font-size:12px;line-height:1.8}
@@ -98,7 +98,7 @@ footer strong{color:var(--pinkT);font-weight:600}
 
 <main class="wrap">
   <section class="bio">
-    <p>London-born blonde, Miami-based ☀️ Professional by day, a lot more fun by night.</p>
+    <p>British blonde. Professional by day, a lot more fun by night.</p>
     <p>Modern woman who does it all, with a side of humour and a healthy dose of reality. I actually read my DMs, and customs are always open 💋</p>
     <p>If that's what you've been looking for… you've found her.</p>
   </section>
